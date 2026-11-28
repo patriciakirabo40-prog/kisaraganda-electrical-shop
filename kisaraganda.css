@@ -1,0 +1,32 @@
+/* Kisaraganda Electronics Shop styling */
+
+:root {
+    --kisa-primary: #0b3d91;
+    --kisa-accent: #f59e0b;
+    --kisa-dark: #1f2937;
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Smooth page navigation */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Keyboard accessibility */
+a:focus,
+button:focus {
+    outline: 2px solid var(--kisa-accent);
+    outline-offset: 3px;
+}
+
+/* Mobile screen adjustments */
+@media (max-width: 768px) {
+    img {
+        max-width: 100%;
+    }
+}
