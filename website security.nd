@@ -1,0 +1,18 @@
+# Website Security Report
+
+## Project
+Kisaraganda Electronics Shop
+
+## Security Measures
+
+1. SSL certificate: HTTPS is enabled on the website.
+2. Secure administration: WordPress dashboard access is password protected.
+3. Database security: Database credentials should be kept private.
+4. Backups: Website backup procedures are important for data recovery.
+5. Updates: WordPress, themes and plugins should be kept updated.
+
+## Website
+https://kisaraganda.noscamcoin.org
+
+## Conclusion
+Security measures are important for protecting website information, maintaining customer trust and ensuring website availability.
